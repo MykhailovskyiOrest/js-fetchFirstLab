@@ -5,7 +5,12 @@
 
 
 function deleteUser(id) {
-  // Ваш код
+  return fetch("https://jsonplaceholder.typicode.com/users/" + id, {
+    method: "DELETE"
+  })
+    .then(function (response) {
+      return response;
+    });
 }
 
 console.log(deleteUser(1));
